@@ -44,13 +44,9 @@ public class Main {
         // Проверяем условия с помощью if-else if-else
         if (ageChild <=5) {
             System.out.println("Если возраст ребенка равен " + ageChild + ", то ему нельзя кататься на аттракционе");
-        } else if (ageChild >= 5 && ageChild < 14) {
-            if (adult == 1) {
+        } else if (ageChild >=5 && ageChild < 14) {
                 System.out.println("Если возраст ребенка равен " + ageChild + ", то ему можно кататься на аттракционе в сопровождении взрослого");
-            } else {
-                System.out.println("Если возраст ребенка равен " + ageChild + ", то ему нельзя кататься на аттракционе");
-            }
-        } if (ageChild >=14) {
+        } else {
             System.out.println("Если возраст ребенка равен " + ageChild + ", то ему можно кататься на аттракционе без сопровождения взрослого");
         }
         // Задаем количество пассажиров в вагоне
